@@ -1,0 +1,6 @@
+[
+  {"id":"mapas","start":"2027-01-20T09:00:00-03:00","end":"2027-01-20T10:15:00-03:00","rooms":["vereda"],"speakers":["pessoa-A"],"equipment":["kit-2"]},
+  {"id":"nuvens","start":"2027-01-20T10:20:00-03:00","end":"2027-01-20T11:30:00-03:00","rooms":["vereda"],"speakers":["pessoa-B"]},
+  {"id":"ficcao","start":"2027-01-20T13:45:00Z","end":"2027-01-20T14:15:00Z","rooms":["mirante"],"speakers":["pessoa-C"]},
+  {"id":"agua","start":"2027-01-20T09:45:00-03:00","end":"2027-01-20T10:45:00-03:00","rooms":["mirante"],"speakers":["pessoa-A"],"equipment":["kit-2","kit-2"]}
+]

@@ -1,0 +1,24 @@
+name: Avaliação ou pedido de licença
+description: Solicite avaliação técnica ou compra da licença Grade Clara. Não inclua dados privados.
+title: Interesse na licença OEM do Grade Clara
+body:
+  - type: dropdown
+    id: finalidade
+    attributes:
+      label: Finalidade
+      options:
+        - Solicitar avaliação técnica
+        - Comprar licença para um produto
+    validations:
+      required: true
+  - type: input
+    id: produto
+    attributes:
+      label: Nome público do produto ou identificador
+    validations:
+      required: true
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente e caso de uso
+      description: Informe só dados que podem aparecer em público. Nunca inclua telefone, e-mail privado, credenciais ou dados de participantes.

@@ -1,0 +1,34 @@
+[
+  {
+    "kind": "equipment",
+    "resource": "kit-2",
+    "earlier": "mapas",
+    "later": "agua",
+    "reason": "overlap",
+    "minutes": 30
+  },
+  {
+    "kind": "rooms",
+    "resource": "mirante",
+    "earlier": "agua",
+    "later": "ficcao",
+    "reason": "room-turnaround",
+    "minutes": 10
+  },
+  {
+    "kind": "rooms",
+    "resource": "vereda",
+    "earlier": "mapas",
+    "later": "nuvens",
+    "reason": "room-turnaround",
+    "minutes": 5
+  },
+  {
+    "kind": "speakers",
+    "resource": "pessoa-A",
+    "earlier": "mapas",
+    "later": "agua",
+    "reason": "overlap",
+    "minutes": 30
+  }
+]
