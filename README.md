@@ -17,6 +17,6 @@ Os horários usam ISO 8601 com offset explícito. O módulo compara instantes po
 
 **R$790** para incorporar a versão 1.x em um produto comercial. A entrega inclui módulo JavaScript, tipos TypeScript, fontes, testes, exemplos e 30 dias de respostas sobre a integração por escrito. Atualizações 1.x publicadas estão incluídas. A licença cobre redistribuição dentro do produto identificado no pedido. O SDK avulso segue reservado.
 
-[Comprar por R$ 790](https://turno.workspace-de-3328.chatgpt.site/loja/grade-clara). O pagamento e a entrega são feitos por e-mail. Para outras licenças ou dúvidas, [abra uma solicitação pública](https://github.com/Briangce/grade-clara/issues/new?template=licenca.yml), sem dados pessoais.
+[Comprar por R$ 790](https://turnodigital.pages.dev/loja/grade-clara). O pagamento e a entrega são feitos por e-mail. Para outras licenças ou dúvidas, [abra uma solicitação pública](https://github.com/Briangce/grade-clara/issues/new?template=licenca.yml), sem dados pessoais.
 
 Desenvolvido com assistência de IA e testes automatizados, incluindo comparação com um verificador independente para 50 grades sintéticas.
